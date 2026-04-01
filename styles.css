@@ -1,1 +1,55 @@
 /* your code */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9f9f9;
+    padding: 50px;
+    display: flex;
+    justify-content: center;
+}
+
+.table-container {
+    width: 100%;
+    max-width: 900px;
+    overflow: hidden; /* Clips children to the border radius */
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse; /* Merges borders for a clean look */
+    background-color: #ffffff;
+}
+
+/* Header Styling */
+thead {
+    background-color: #246097; /* Blue color from image */
+    color: #ffffff;
+}
+
+th {
+    padding: 15px 20px;
+    text-align: left;
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* Body Styling */
+td {
+    padding: 15px 20px;
+    color: #444;
+    font-size: 15px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+/* Zebra Striping: Style every second row */
+tbody tr:nth-child(even) {
+    background-color: #e0e0e0;
+}
+
+/* Hover effect for better readability */
+tbody tr:hover {
+    background-color: #d1d9e6;
+    transition: background-color 0.2s ease;
+}
